@@ -1,2 +1,2 @@
 # personal_study
-My first personal study and research 
+My very first study and research
